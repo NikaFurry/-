@@ -1,0 +1,17 @@
+{
+  "name": "pioneer",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node nood.js",
+    "dev": "nodemon nood.js"
+  },
+  "keywords": [],
+  "author": "Malyzantceva Veronika",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
